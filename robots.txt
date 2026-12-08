@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sibtainx.github.io/podsx-website-/sitemap.xml
